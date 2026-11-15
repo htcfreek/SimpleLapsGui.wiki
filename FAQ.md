@@ -11,10 +11,6 @@
 
 No it doesn't. Unfortunately some scanners are triggered by PowerShell scripts in a zip file. (Feel free to report the download / script as false positive to the manufacturer of your scanner.)
 
-**Why does Windows / Smart Screen will warn about untrusted publisher?**
-
-This is because the files are not digitally signed. You can safely proceed with this warning by clicking 'yes' and accepting the risk. (The cost for the signing process would be too expensive for an open source project I do not earn money from. The cost for the signing process would be too expensive for an open source project I do not earn money from.)
-
 **Why is there a copilopt-workspace directory? Have you used AI like copilot?**
 
 This folder contains a configuration file that disallows GitHub Copilot to create Issue comments and Pull Requests.
@@ -23,6 +19,10 @@ This folder contains a configuration file that disallows GitHub Copilot to creat
 > This tool is developed by me and not by any AI. There was no AI used to create code that is written in this script.
 
 ## Installation and uninstallation
+
+**Why does Windows / Smart Screen warn about untrusted publisher?**
+
+This is because the files are not digitally signed. You can safely proceed with this warning by clicking 'yes' and accepting the risk. (The cost for the signing process would be too expensive for an open source project I do not earn money from. The cost for the signing process would be too expensive for an open source project I do not earn money from.)
 
 **Can you support Windows Server 2016?**
 
