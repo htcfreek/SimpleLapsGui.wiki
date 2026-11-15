@@ -1,4 +1,4 @@
-Welcome to the SimpleLapsGui wiki.
+# Welcome to the SimpleLapsGui wiki.
 
 Here you can find information about the following things:
 - Installation and setup
