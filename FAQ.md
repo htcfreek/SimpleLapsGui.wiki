@@ -24,6 +24,10 @@ This folder contains a configuration file that disallows GitHub Copilot to creat
 
 This is because the files are not digitally signed. You can safely proceed with this warning by clicking 'yes' and accepting the risk. (The cost for the signing process would be too expensive for an open source project I do not earn money from. The cost for the signing process would be too expensive for an open source project I do not earn money from.)
 
+**Why do some anti-virus scanners warn about PowerShell execution in the setup?**
+
+At installation and uninstallation the setup executes PowerShell commands. The PowerShell commands are required for creating and deleting the Windows Event Log category.
+
 **Can you support Windows Server 2016?**
 
 No. As long as Microsoft doesn't provide the PowerShell cmdlets on Server 2016, I can't support this OS.
