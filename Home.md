@@ -1,4 +1,4 @@
-**Welcome to the Simple LAPS GUI wiki**
+**Welcome to the Simple LAPS GUI wiki!**
 
 
 Here you can find information about the following things:
