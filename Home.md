@@ -1,4 +1,4 @@
-## Simple LAPS GUI
+<img align="center" alt="Simple LAPS GUI GitHub social preview" src="https://github.com/htcfreek/SimpleLapsGui/blob/main/screenshots/github-social-preview.png" width="750"/>
 
 Simple LAPS GUI is a simple and fast GUI for Microsoft LAPS (legacy) and Windows LAPS. With this tool you can query passwords and change the expiration timestamp.
 
