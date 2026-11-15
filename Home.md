@@ -2,7 +2,7 @@
 
 Simple LAPS GUI is a simple and fast GUI for Microsoft LAPS (legacy) and Windows LAPS. With this tool you can query passwords and change the expiration timestamp.
 
-### Why Simple LAPS GUI?
+## Why Simple LAPS GUI?
 
 ✔️ Simple and fast to use.
 
@@ -15,7 +15,7 @@ Simple LAPS GUI is a simple and fast GUI for Microsoft LAPS (legacy) and Windows
 ✔️ Great features for users with visual impairment.
 
 
-### Features
+## Features
 * Simple and fast: Run the PowerShell script or Batch file, type the computer name and press the ENTER key.
 * Supports Microsoft LAPS (legacy) and Windows LAPS on Active Directory environments.
 * Query the user name, password and password expiration timestamp of the LAPS account.
@@ -28,7 +28,7 @@ Simple LAPS GUI is a simple and fast GUI for Microsoft LAPS (legacy) and Windows
 * Use Administrative Templates/GPO to configure the app.
 * Logging to a file or Windows Event Log.
 
-### Screenshots
+## Screenshots
 
 | Main window | Zoom view |
 |---|---|
