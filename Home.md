@@ -1,10 +1,35 @@
-**Welcome to the Simple LAPS GUI wiki!**
+## Simple LAPS GUI
+
+Simple LAPS GUI is a simple and fast GUI for Microsoft LAPS (legacy) and Windows LAPS. With this tool you can query passwords and change the expiration timestamp.
+
+### Why Simple LAPS GUI?
+
+✔️ Simple and fast to use.
+
+✔️ Portable execution supported.
+
+✔️ No need to install RSAT tools.
+
+✔️ Technicians do not have to learn PowerShell commands.
+
+✔️ Great features for users with visual impairment.
 
 
-Here you can find information about the following things:
-- Installation and setup
-- Required domain permission
-- App configuration
-- Logging
+### Features
+* Simple and fast: Run the PowerShell script or Batch file, type the computer name and press the ENTER key.
+* Supports Microsoft LAPS (legacy) and Windows LAPS on Active Directory environments.
+* Query the user name, password and password expiration timestamp of the LAPS account.
+* Query the account history of computer objects in your local Active Directory (Windows LAPS only).
+* Multi-domain support.
+* Copy user names and passwords to the clipboard.
+* Zoom view for user name and password with text formatting to distinguish different character groups.
+* Change the expiration timestamp.
+* Close the window by pressing the ESCAPE key.
+* Use Administrative Templates/GPO to configure the app.
+* Logging to a file or Windows Event Log.
 
-And of course you can find the FAQ section here.
+### Screenshots
+
+| Main window | Zoom view |
+|---|---|
+| <img align="left" src="https://github.com/htcfreek/SimpleLapsGui/blob/main/screenshots/SLGv2_Screenshot.png" alt="Simple LAPS GUI" /> | <img align="right" src="https://github.com/htcfreek/SimpleLapsGui/blob/main/screenshots/SLGv2_Screenshot_ZoomView.png" alt="Simple LAPS GUI: Zoom view"/> |
